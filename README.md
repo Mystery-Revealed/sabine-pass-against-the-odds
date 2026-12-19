@@ -15,7 +15,7 @@ Everyone in the class plays **Lt. Dick Dowling**, commanding roughly forty-seven
 - **The honest design:** there is **no early-fail** — the pass holds in every run. Ammunition takes **unavoidable scripted hits** once the guns speak (Phase 4 and Phase 5, −10 each) and Discipline takes one scripted hit under the Phase 3 bombardment (−5) — even a perfect run ends with the shell racks low, because the real Guards fired almost everything they had in under an hour. Preparation made every shell count; it didn't make them infinite.
 - **Sensitivity:** competence and courage are graded; the Confederate cause is never celebrated. The debrief states plainly that holding this door kept Texas's war going, and that war was fought to defend slavery — both the skill on display and the cause it served are named honestly. The Davis Guards were immigrant Texans (Irish dockworkers), an immigrant story inside a Texas story. Non-graphic throughout: disabled boilers and grounded gunboats, never bodies.
 
-Built on the shared Texas History game engine (Pattern A): server-authoritative Node + Express + Socket.IO, a React 18 + Vite thin client, one Render web service, and a live **Teacher Command Center** reporting one class-wide accuracy group. All session state lives in server memory — no database. See `D:\Texas History\Common_Build_Standards.md`.
+Built on the shared Texas History game engine (Pattern A): server-authoritative Node + Express + Socket.IO, a React 18 + Vite thin client, one Render web service, and a live **Teacher Command Center** reporting one class-wide accuracy group. All session state lives in server memory — no database. See `E:\Mystery Revealed\Apps and Games\Texas History\Common_Build_Standards.md`.
 
 ## Run it locally
 
